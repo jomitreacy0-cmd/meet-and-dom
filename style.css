@@ -1,0 +1,52 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style the page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    padding: 40px;
+}
+
+/* Style the heading */
+h1 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Style the paragraphs */
+.text {
+    font-size: 18px;
+    color: #555;
+    margin: 15px 0;
+}
+
+/* Style the button */
+#btn {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 20px 0;
+}
+
+#btn:hover {
+    background-color: #0056b3;
+}
+
+/* Style the image */
+#image {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid #007BFF;
+    margin-top: 20px;
+}
